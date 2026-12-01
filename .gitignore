@@ -1,0 +1,13 @@
+# Monorepo ignores
+node_modules/
+*.apk
+.DS_Store
+.env
+.env.local
+__pycache__/
+*.pyc
+venv/
+.venv/
+dist/
+build/
+
